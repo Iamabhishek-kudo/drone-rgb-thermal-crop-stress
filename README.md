@@ -42,7 +42,7 @@ unzip -j "Pseudo-coloring RGB.zip" -d data/PC
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/drone-rgb-thermal-crop-stress.git
+git clone https://github.com/Iamabhishek-kudo/drone-rgb-thermal-crop-stress.git
 cd drone-rgb-thermal-crop-stress
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
