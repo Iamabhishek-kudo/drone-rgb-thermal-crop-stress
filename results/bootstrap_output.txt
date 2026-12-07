@@ -1,0 +1,3 @@
+AUC(CNN-RGB) - AUC(CNN-Thermal) = +0.052  95% CI [+0.043, +0.063]
+AUC(CNN-EarlyFusion) - AUC(CNN-RGB) = +0.032  95% CI [+0.026, +0.037]
+AUC(CNN-EarlyFusion) - AUC(CNN-LateFusion) = +0.026  95% CI [+0.022, +0.031]
